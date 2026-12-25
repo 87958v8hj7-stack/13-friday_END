@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>13일의 금요일 공략집</title>
+<meta name="claude:search" content="공포 웹게임 ‘13일의 금요일: 야간 근무 수칙’의 공략집. 벽걸이 일력의 테이프를 떼면 열리고, 단서 판독기, 추천 동선, 장소별 할 일, 무전 구별법, 돌발 이벤트의 안전한 선택, 결말 15종과 근무 표식 11종의 조건을 볼 수 있다. 붉은 벽의 13일 금요일이 푸른 14일 토요일로 넘어가는 화면. 게임 가이드, 엔딩 조건, walkthrough.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&family=Nanum+Pen+Script&family=Noto+Serif+KR:wght@700;900&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#151312);--ink:light-dark(#171413,#f1ece6);--dim:light-dark(#5f5853,#b3aaa2);--line:light-dark(#ddd6d0,#3a3430);--soft:light-dark(#f2f2f4,#201c1a);--red:light-dark(#bf1128,#ff6b78);--blue:light-dark(#1d46b4,#8fadff);--field:#b80f26;--serif:'Noto Serif KR','Batang',serif;--pen:'Nanum Pen Script',cursive}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 'IBM Plex Sans KR','Malgun Gothic',sans-serif;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip}
+body.open{--field:#1b41a6}
+[hidden]{display:none!important}
+button,input{font:inherit;color:inherit}button{cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:3px solid #ffb400;outline-offset:2px}
+.band{padding:clamp(40px,6vw,76px) max(5vw,16px)}.band>*{max-width:1080px;margin-inline:auto}.alt{background:var(--soft)}
+h2{font:900 clamp(28px,5vw,42px)/1.2 var(--serif);margin-top:0;margin-bottom:10px}h3{font:700 20px/1.4 var(--serif);margin:0 0 8px}
+p{margin:0 0 12px}.lead{color:var(--dim);margin-bottom:26px}.lead,.lead+p{max-width:1080px}
+b.r{color:var(--red)}b.b{color:var(--blue)}
+.ar{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin:0;font-weight:700}.ar i{font-style:normal;color:var(--red);font-weight:700}.ar i+span{white-space:normal}.ar span{display:inline-block}
+.sp{position:relative;cursor:pointer;min-height:46px;border-radius:4px}.sp>div{transition:filter .25s}.sp:not(.on)>div{filter:blur(7px);opacity:.75;user-select:none;-webkit-user-select:none;pointer-events:none}
+.sp:not(.on)::after{content:'눌러서 보기';white-space:nowrap;position:absolute;inset:0;margin:auto;width:max-content;height:32px;line-height:32px;padding:0 14px;border-radius:16px;background:#171413;color:#fff;font-size:14px;font-weight:700}
+.btn{min-height:46px;padding:8px 20px;border:2px solid currentColor;background:none;border-radius:4px;font-weight:700}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.cover{background:var(--field);color:#fff;transition:background .9s;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:clamp(28px,6vw,90px);align-items:center;padding:clamp(28px,5vw,64px) max(6vw,16px);min-height:min(100vh,820px);max-width:none;overflow:clip}
+.cover h1{font:900 clamp(38px,6.6vw,68px)/1.12 var(--serif);margin:0 0 16px}.cover p{max-width:30em;font-size:17px}
+.cover .say{justify-self:end;width:100%;max-width:520px}
+.cover .btn{background:#fff;color:var(--field);border-color:#fff;margin-top:10px;padding-inline:26px}
+.cal{position:relative;perspective:1300px;padding-top:26px;filter:drop-shadow(0 22px 26px rgba(0,0,0,.38));max-width:440px;width:100%}
+.cal::before{content:'';position:absolute;z-index:4;top:0;left:0;right:0;height:42px;border-radius:5px 5px 2px 2px;background:linear-gradient(#4a4340,#211d1b 60%,#332d2a)}
+.cal::after{content:'';position:absolute;z-index:5;top:13px;left:18%;right:18%;height:12px;background:radial-gradient(circle at 6px 6px,#e9e4dd 0 4.5px,transparent 5px) 0 0/calc((100% - 12px)/3) 12px}
+.leaf{background:linear-gradient(#e7e1d8,#fffdf9 9%,#fbf8f2);color:#171413;aspect-ratio:4/4.9;padding:34px 22px 16px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;box-shadow:0 5px 0 -1px #efe9e0,0 6px 0 -1px #c9c1b6,0 11px 0 -2px #f3eee6,0 12px 0 -2px #c9c1b6}
+.leaf .top{align-self:stretch;display:flex;justify-content:space-between;border-bottom:2px solid;padding-bottom:6px;font-weight:700}
+.leaf .n{font:900 clamp(170px,46vw,268px)/.86 var(--serif);letter-spacing:-.05em;margin-left:-.05em}
+.leaf .d{font:900 27px/1.2 var(--serif)}.leaf small{font-size:14px;color:#5f5853}
+.f13{position:absolute;inset:26px 0 0;z-index:3;color:#b80f26;transform-origin:50% 0;transition:transform 1s cubic-bezier(.5,0,.8,.5),opacity .3s .75s;box-shadow:none}
+.f14{color:#1b41a6}
+.hand{position:absolute;right:9%;top:35%;width:38%;opacity:.13;transform:rotate(14deg)}
+.tape{position:absolute;z-index:2;left:-4%;right:-4%;bottom:21%;min-height:56px;border:0;background:rgba(238,214,128,.93);color:#3b2a08;font:400 34px/1 var(--pen);transform:rotate(-4deg);transition:transform .5s,opacity .5s;clip-path:polygon(0 0,1% 20%,0 40%,1% 60%,0 80%,1% 100%,99% 100%,100% 80%,99% 60%,100% 40%,99% 20%,100% 0)}
+.open .tape{transform:translate(60%,90px) rotate(24deg);opacity:0}.open .f13{transform:rotateX(118deg);opacity:0;pointer-events:none}
+nav{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:2px solid var(--ink);display:flex;overflow-x:auto;padding:0 max(3vw,8px);scrollbar-width:none}
+nav a{flex:none;color:inherit;text-decoration:none;font-weight:700;padding:12px;min-height:48px}nav a:hover{color:var(--blue)}
+html{scroll-padding-top:64px}
+@media(max-width:760px){.cover{grid-template-columns:minmax(0,1fr);gap:26px;padding-top:24px}.cal{max-width:310px;margin:auto;order:-1}.leaf .n{font-size:180px}.leaf{padding-inline:16px}.tape{font-size:28px;min-height:48px}.cover .say{justify-self:start}.cover h1{font-size:36px}}
+</style>
+<header class="cover">
+  <div class="say">
+    <h1>13일의 금요일<br>공략집</h1>
+    <p id="cv">야간 근무 수칙 중에서 믿어도 되는 줄, 토요일까지 가는 길, 결말 15종의 조건을 모았습니다.</p>
+    <p id="warn">정답과 결말이 모두 들어 있습니다. 스스로 풀어 보고 싶다면 이 장은 그대로 두세요.</p>
+    <button class="btn" id="peel" type="button">테이프를 떼고 펼친다</button>
+  </div>
+  <div class="cal" aria-hidden="false">
+    <div class="leaf f14"><div class="top"><span>■월</span><span>공략집</span></div><div class="n">14</div><div><div class="d">토요일</div><small>오늘은 출근하지 않습니다</small></div></div>
+    <div class="leaf f13" id="f13"><div class="top"><span>■월</span><span>12층 탕비실</span></div>
+      <svg class="hand" viewBox="0 0 100 130" aria-hidden="true"><g fill="none" stroke="#171413" stroke-linecap="round"><path stroke-width="15" d="M27 62V26M45 56V13M63 57V17M80 65V34M20 92 7 72"/><path stroke-width="46" d="M50 88v10"/></g></svg>
+      <div class="n">13</div><div><div class="d">금요일</div><small>FRIDAY</small></div>
+      <button class="tape" id="tape" type="button">넘기지 마시오</button></div>
+  </div>
+</header>
+
+<div id="guide" hidden>
+<nav aria-label="공략 목차"><a href="#basic">기본</a><a href="#hint">힌트 자리</a><a href="#decode">단서 판독</a><a href="#route">추천 동선</a><a href="#place">장소</a><a href="#radio">무전</a><a href="#cont">오염도</a><a href="#event">돌발</a><a href="#end">결말</a><a href="#mark">표식</a></nav>
+
+<style>
+.six{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 36px;margin-bottom:38px}.six div{border-top:3px solid var(--ink);padding-top:12px}.six p{margin:0}
+.rules{display:grid;gap:0;margin:0;padding:0;list-style:none;border-top:2px solid var(--ink)}
+.rules li{display:grid;grid-template-columns:3.4em 8.2em minmax(0,1fr);gap:4px 14px;padding:11px 0;border-bottom:1px solid var(--line)}
+.rules .k{font-weight:700}
+@media(max-width:820px){.six{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}}
+@media(max-width:560px){.six{grid-template-columns:minmax(0,1fr)}.rules li{grid-template-columns:3em minmax(0,1fr)}.rules li span:last-child{grid-column:2}}
+</style>
+<section class="band" id="basic">
+  <h2>이것만 알고 들어가도 산다</h2>
+  <p class="lead">12:13 시작, 13:13 마감. 수칙 아홉 줄 중 네 줄은 가짜.</p>
+  <div class="six">
+    <div><h3>13:13 전에 1층 게이트</h3><p>찍기만 하면 생존</p></div>
+    <div><h3>파란 볼펜, 손글씨</h3><p>믿는다. 검은 볼펜과 인쇄는 반대로</p></div>
+    <div><h3>무전</h3><p>부르는 말이 다르면 가짜</p></div>
+    <div><h3>엘리베이터 13 버튼</h3><p>누르지 않는다</p></div>
+    <div><h3>탕비실 달력</h3><p>증거 셋을 모은 뒤에만 넘긴다</p></div>
+    <div><h3>13층</h3><p>이름을 말하지 않는다</p></div>
+  </div>
+  <h3>수칙 아홉 줄, 어디까지 믿을까</h3>
+  <ul class="rules" id="rules"></ul>
+  <style>
+  #hint{margin-top:clamp(48px,7vw,80px)}
+  .hs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 44px}.hs>div{display:grid;grid-template-columns:82px minmax(0,1fr);gap:0 16px;border-top:3px solid var(--ink);padding:14px 0 22px}
+  .hs h3{margin:0;font-size:17px}.hs h3 b{display:block;font:900 32px/1.1 var(--serif)}.hs .ar{padding:3px 0}
+  .hs .j{margin:8px 0 0;font-size:15px}.hs .j b{color:var(--blue)}.hs .j b+b,.hs .j .n{color:var(--red)}
+  @media(max-width:820px){.hs{grid-template-columns:minmax(0,1fr)}}
+  </style>
+  <h2 id="hint">변하는 수칙, 힌트는 여기에</h2>
+  <p class="lead">한 곳만 봐도 답이 나옵니다. 막힌 수칙만 눌러 보세요.</p>
+  <p><button class="btn" type="button" data-all="#hs">모두 보기</button></p>
+  <div class="hs" id="hs"></div>
+</section>
+
+<style>
+.dec{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.q{background:var(--bg);border:1px solid var(--line);padding:20px;display:grid;gap:12px;align-content:start}
+.q h3{margin:0}.q .w{font-size:15px;color:var(--dim);margin:0}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:6px;border:0;padding:0;margin:0}.seg legend{font-size:14px;font-weight:700;padding:0;margin-bottom:5px}
+.seg button{min-height:46px;border:1px solid var(--dim);background:none;border-radius:3px;padding:6px 8px;line-height:1.35;font-size:15px}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.ans{border-top:1px dashed var(--dim);padding-top:10px;min-height:92px;font:400 27px/1.25 var(--pen);color:var(--blue);margin:0}.ans.no{color:var(--dim)}.ans small{display:block;font:400 14px/1.5 'IBM Plex Sans KR',sans-serif;color:var(--dim)}
+.tools{margin-top:18px}
+@media(max-width:640px){.dec{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band alt" id="decode">
+  <h2>단서 하나로 정답 찾기</h2>
+  <p class="lead">게임에서 본 것을 누르면 답이 나옵니다.</p>
+  <div class="dec" id="dec"></div>
+  <p class="tools"><button class="btn" id="decReset" type="button">새 판 시작, 모두 지우기</button></p>
+</section>
+
+<style>
+.steps{list-style:none;padding:0;margin:0}.steps li{display:grid;grid-template-columns:92px minmax(0,1fr);gap:0 26px;padding-bottom:26px;position:relative}
+.steps li::before{content:'';position:absolute;left:104px;top:12px;bottom:-12px;width:2px;background:var(--line)}.steps li:last-child::before{display:none}
+.steps li::after{content:'';position:absolute;left:99px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--blue)}
+.steps time{font:900 25px/1.15 var(--serif)}.steps h3{margin:0 0 4px}.steps p{margin:0;max-width:44em}.steps .x{color:var(--red);font-weight:500}
+@media(max-width:560px){.steps li{grid-template-columns:62px minmax(0,1fr);gap:0 24px}.steps time{font-size:20px}.steps li::before{left:73px}.steps li::after{left:68px}}
+.steps .sp{max-width:560px}.more .sp{max-width:560px}.more{border-top:3px solid var(--ink);padding-top:16px;margin-top:10px}
+</style>
+<section class="band" id="route">
+  <h2>전원 생환까지 약 25분</h2>
+  <p class="lead">가장 좋은 결말 ‘토요일’로 가는 길. 이벤트에 따라 2~5분 달라집니다.</p>
+  <p><button class="btn" type="button" data-all="#steps">모두 보기</button></p>
+  <ol class="steps" id="steps"></ol>
+  <div class="more"><h3>달력 넘기기 전, 시간이 남으면</h3><div class="sp" role="button" tabindex="0" aria-label="스포일러, 눌러서 보기"><div aria-hidden="true" inert>복합기, 회의실 CCTV, 옥상 담배 깡통에서 숨은 수칙 모으기</div></div></div>
+</section>
+
+<style>
+.fl{display:grid;grid-template-columns:110px minmax(0,1fr);gap:0 28px;border-top:3px solid var(--ink);padding:18px 0 8px}
+.fl .no{font:900 46px/1 var(--serif)}.fl.r .no{color:var(--red)}
+.rm{padding-bottom:18px}.rm ul{margin:0;padding:0;list-style:none}.rm label{display:grid;grid-template-columns:24px minmax(0,1fr);gap:10px;padding:7px 0;cursor:pointer}
+input[type=checkbox]{width:22px;height:22px;margin:3px 0 0;accent-color:var(--blue)}
+.rm input:checked+span{color:var(--dim);text-decoration:line-through;text-decoration-thickness:1px}
+.tag{font-size:14px;font-weight:700;color:var(--blue);margin-right:6px;white-space:nowrap}.tag.d{color:var(--red)}
+.prog{font-weight:700;margin-bottom:20px}
+@media(max-width:640px){.fl{grid-template-columns:minmax(0,1fr)}.fl .no{font-size:36px;margin-bottom:10px}}
+</style>
+<section class="band alt" id="place">
+  <h2>장소마다 할 일</h2>
+  <p class="lead">누르면 보이고, 한 일은 체크해서 지우기. 엘리베이터는 12·7·4·1층에만 섭니다.</p>
+  <p class="prog" id="prog"></p>
+  <p><button class="btn" type="button" data-all="#floors">모두 보기</button></p>
+  <div id="floors"></div>
+  <p class="tools"><button class="btn" id="plReset" type="button">체크 모두 지우기</button></p>
+</section>
+
+<style>
+.rad{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px}
+.nm label{font-weight:700;display:block;margin-bottom:6px}.nm input{width:100%;max-width:320px;min-height:48px;border:2px solid var(--ink);background:var(--bg);padding:6px 12px;border-radius:3px;font-size:18px}
+.call{margin:18px 0 0}.call dt{font-weight:700;margin-top:12px}.call dd{margin:0;font:700 24px/1.4 var(--serif)}.call .t{color:var(--blue)}.call .f{color:var(--red)}
+.rad ul{margin:0;padding-left:1.1em}.rad .rl{list-style:none;padding:0}.rad li{padding:9px 0;border-bottom:1px solid var(--line)}.rad li b{display:block;color:var(--blue)}
+@media(max-width:700px){.rad{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="radio">
+  <h2>진짜 최 요원 가려내기</h2>
+  <p class="lead">다른 것은 나를 부르는 말 하나.</p>
+  <div class="rad">
+    <div class="nm"><label for="who">확인서에 서명한 이름</label><input id="who" maxlength="8" value="홍길동" autocomplete="off">
+      <dl class="call" id="call" aria-live="polite"></dl></div>
+    <ul class="rl">
+      <li>헷갈린다<b>→ "방금 저를 뭐라고 부르셨어요?"</b></li>
+      <li>진짜다<b>→ 대답한다 (신뢰 상승)</b></li>
+      <li>가짜에게 대답했다<b>→ 12층에서 엘리베이터로 내려가지 않기, 계단으로</b></li>
+      <li>비밀번호가 1313이라고 한다<b>→ 가짜</b></li>
+      <li>오염도 40% 이상<b>→ 잡음이 끼면 진짜, 또렷하면 가짜</b></li>
+      <li>길을 잃었다<b>→ 무전 버튼 1초 꾹 (한 판 세 번)</b></li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px}.bars{list-style:none;padding:0;margin:0}
+.bars li{padding:8px 0}.bars .h{display:flex;justify-content:space-between;gap:12px}.bars .h b{white-space:nowrap}.bars i{display:block;height:7px;background:var(--blue);margin-top:4px}
+.th{list-style:none;margin:0;padding:0}.th li{display:grid;grid-template-columns:62px minmax(0,1fr);gap:12px;padding:9px 0;border-bottom:1px solid var(--line)}.th b{font:900 20px/1.4 var(--serif);color:var(--red)}
+@media(max-width:700px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band alt" id="cont">
+  <h2>오염도는 40% 아래로</h2>
+  <p class="lead">12:28, 12:43, 12:58, 13:08에 졸음으로 5, 7, 9, 11%씩 오릅니다. 회복은 오른 뒤에 쓰세요.</p>
+  <div class="two"><div><h3>내리는 방법</h3><ul class="bars" id="heal"></ul></div><div><h3>오르면 생기는 일</h3><ul class="th" id="th"></ul></div></div>
+</section>
+
+<style>
+#evd summary{width:max-content;cursor:pointer;list-style:none;margin-bottom:18px;display:block}#evd summary::-webkit-details-marker{display:none}#evd[open] summary{opacity:.7}.ev{list-style:none;margin:0;padding:0;columns:2;column-gap:44px}.ev li{break-inside:avoid;padding:12px 0;border-bottom:1px solid var(--line)}.ev .sp{display:flex;align-items:center}.ev .s{display:block;color:var(--dim)}.ev .a{display:block;font-weight:700;color:var(--blue)}.ev small{font-size:14px;color:var(--dim)}
+@media(max-width:760px){.ev{columns:1}}
+</style>
+<section class="band" id="event">
+  <h2>돌발 이벤트, 안전한 선택</h2>
+  <p class="lead">이벤트 내용과 안전한 선택을 따로 가렸습니다.</p>
+  <details id="evd"><summary class="btn">어떤 이벤트가 있는지 보기</summary>
+  <p><button class="btn" type="button" data-all="#ev">안전한 선택 모두 보기</button></p>
+  <ul class="ev" id="ev"></ul></details>
+</section>
+
+<style>
+#end{background:#1b41a6;color:#fff}#end .lead{color:#dbe4ff}
+.mon{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:2px;background:#cfc8bf;border:2px solid #fff;color:#171413}
+.mon>*{background:#fffdf9;border:0;padding:7px 6px;text-align:left;min-height:88px;border-radius:0;position:relative;display:flex;flex-direction:column;justify-content:flex-start}
+.mon .wd{min-height:0;display:block;text-align:center;font-weight:700;padding:6px 0}.mon .sun{color:#b80f26}.mon .sa{color:#1b41a6}
+.mon .o{color:#aaa198;min-height:42px}.mon b{font:900 25px/1 var(--serif);display:block}.mon .o b{font-size:17px;font-weight:700}.mon .t{display:block;font-size:14px;font-weight:700;line-height:1.3;margin-top:6px}
+.mon button[aria-pressed=true]{background:#ffe9a8}.mon button.got::after{content:'';position:absolute;left:0;top:1px;width:40px;height:33px;border:3px solid #d3192b;border-radius:52% 46% 55% 44%;transform:rotate(-9deg)}
+.mon .x{color:#b80f26}
+.det{background:#fffdf9;color:#171413;margin-top:18px;padding:clamp(18px,3vw,32px);min-height:270px}.det h3{font-size:28px;font-weight:900;margin:0}.det .g{color:#5f5853}.det .hn{font:400 27px/1.3 var(--pen);color:#1b41a6}
+.det .c{border-top:2px solid;padding-top:14px;margin-top:14px}.det .ar{font-size:18px}.det .ar i{color:#b80f26}.det .c ul{margin:12px 0 14px;padding-left:1.1em}.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}.det .btn.p{background:#1b41a6;border-color:#1b41a6;color:#fff}
+@media(max-width:640px){.mon>*{min-height:54px;padding:12px 4px;text-align:center}.mon .o{min-height:36px}.mon .t{display:none}.mon b{font-size:22px}.mon button.got::after{left:50%;margin-left:-20px;top:6px}}
+</style>
+<section class="band" id="end">
+  <h2>결말 15종</h2>
+  <p class="lead">날짜를 고르세요. 위는 힌트, 아래는 조건입니다. <span id="cnt"></span></p>
+  <div class="mon" id="mon"></div>
+  <div class="det" id="det" aria-live="polite"></div>
+</section>
+
+<style>
+.mk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 44px}.mi{border-bottom:1px solid var(--line);padding:14px 0}.mi h3{margin:0;font-size:19px}.mi p{color:var(--dim);margin:0 0 4px}.det .sp:has(.hn):not(.on)::after,.mi h3+.sp:not(.on)::after{content:'힌트 보기'}.det .c .sp:not(.on)::after{content:'조건 보기'}.mi .sp+.sp:not(.on)::after{content:'방법 보기'}.mi .sp{display:flex;align-items:center;font-weight:700}
+footer{background:#1b41a6;color:#fff;padding:26px max(5vw,16px)}footer p{max-width:1080px;margin:auto}
+@media(max-width:700px){.mk{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="mark">
+  <h2>근무 표식 11종</h2>
+  <p class="lead">위는 힌트, 아래는 받는 방법입니다.</p>
+  <div class="mk" id="mk"></div>
+</section>
+<footer><p>‘13일의 금요일 : 야간 근무 수칙’ 공략집. 다음 금요일에 봅시다.</p></footer>
+</div>
+
+<script>
+{
+const $=s=>document.querySelector(s),get=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const esc=t=>String(t).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+
+const ar=t=>'<p class="ar">'+t.split('>').map((x,i)=>(i?'<i aria-label="다음">→</i>':'')+'<span>'+x.trim()+'</span>').join('')+'</p>';
+
+/* 스포일러: 누르면 흐림이 걷힌다 */
+const sp=(h,on)=>`<div class="sp${on?' on':''}" role="button" tabindex="0" aria-label="${on?'':'스포일러, 눌러서 보기'}"><div${on?'':' aria-hidden="true" inert'}>${h}</div></div>`;
+const spT=x=>{const on=x.classList.toggle('on');x.firstElementChild.toggleAttribute('aria-hidden',false);x.firstElementChild.inert=!on;if(on)x.removeAttribute('aria-label');else{x.firstElementChild.setAttribute('aria-hidden','true');x.setAttribute('aria-label','스포일러, 눌러서 보기')}};
+document.addEventListener('click',e=>{const x=e.target.closest('.sp');if(x&&!(x.classList.contains('on')&&x.closest('#floors')))spT(x);const a=e.target.closest('[data-all]');if(a){const L=[...document.querySelectorAll(a.dataset.all+' .sp')],on=L.some(q=>!q.classList.contains('on'));L.forEach(q=>q.classList.contains('on')!==on&&spT(q));a.dataset.t??=a.textContent;a.textContent=on?'모두 가리기':a.dataset.t}});
+document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.classList?.contains('sp')){e.preventDefault();spT(e.target)}});
+
+/* 표지 */
+const reveal=now=>{document.body.classList.add('open');$('#guide').hidden=false;$('#warn').hidden=true;$('#peel').textContent='공략 보기';$('#tape').tabIndex=-1;$('#f13').setAttribute('aria-hidden','true');$('#cv').textContent='야간 근무 수칙 중에서 믿어도 되는 줄, 토요일까지 가는 길, 결말 15종의 조건을 모았습니다. 필요한 곳부터 골라 보세요.';try{sessionStorage.setItem('f13guide','1')}catch(e){}};
+const go=()=>{if(document.body.classList.contains('open'))$('#basic').scrollIntoView();else reveal()};
+$('#tape').onclick=$('#peel').onclick=go;
+try{if(sessionStorage.getItem('f13guide'))reveal()}catch(e){}
+
+/* 수칙 */
+$('#rules').innerHTML=[
+['1조','13층 버튼','b','진짜','누르지 않는다'],
+['2조','달력','r','판마다 다름','증거 셋 전에는 넘기지 않는다'],
+['3조','요일','r','판마다 다름','목요일 또는 토요일'],
+['4조','전화','r','판마다 다름','일곱 번 또는 열두 번'],
+['5조','가면','r','판마다 다름','눈 감고 열셋 또는 인사'],
+['6조','퇴근','b','진짜','13시 13분'],
+['7조','거울','r','판마다 다름','표정 유지 또는 등 돌리기'],
+['8조','명함','r','판마다 다름','받지 않는다'],
+['9조','사원증','r','늘 가짜','내려놓지 말고 이름을 부른다']
+].map(([a,b,c,d,e])=>`<li><span class="k">${a}</span><span>${b}</span><span><b class="${c}">${d}</b> ${e}</span></li>`).join('');
+
+/* 힌트 자리 */
+$('#hs').innerHTML=[
+['2조','달력',['탕비실 > 달력 가까이 보기','1층 > 경비실 > 출입 기록부'],'둘 다 진짜'],
+['3조','요일',['사무실 > 열세 번째 책상 > 업무일지','회의실 > 화이트보드'],'파란 볼펜','검은 볼펜'],
+['4조','전화',['사무실 > 열세 번째 책상 > 포스트잇','탕비실 > 냉장고 > 당번표'],'손글씨 숫자','인쇄된 숫자'],
+['5조','가면',['엘리베이터 홀 > 비상계단 문 안내문','사무실 > 복합기(비밀번호) > 회의실 > CCTV'],'파란 볼펜, 시간이 흐르는 화면','검은 볼펜, 13:13:13에 멈춘 화면'],
+['7조','거울',['화장실 > 문 안쪽','화장실 > 안쪽 칸 벽'],'뒤집힌 글씨','바로 읽히는 글씨'],
+['8조','명함',['회의실 > 명함꽂이','1층 > 로비 > 소파 틈'],'둘 다 진짜'],
+['9조','사원증',['1층 > 경비실 > 외선 전화'],'진짜 9조를 들려준다'],
+['아무거나','한 줄',['7층 > 문서고 > 개정판 상자'],'가짜 세 줄 중 하나의 원래 문장']
+].map(([n,t,c,a,b])=>`<div><h3><b${n.length>2?' style="font-size:19px"':''}>${n}</b>${t}</h3>${sp(`${c.map(ar).join('')}<p class="j">${b?`<b>${a}</b> = 그대로<br><b class="n">${b}</b> = 반대로`:a}</p>`,false)}</div>`).join('');
+
+/* 판독기 */
+const D=[
+{k:'day',t:'요일을 물으면',w:'열세 번째 책상의 업무일지, 회의실 화이트보드',l:['파란 볼펜','검은 볼펜'],v:['목요일','토요일'],a:['"목요일이에요."','"토요일이에요."'],n:'묻는 직원에게 말을 걸지 않아도 진행에는 지장이 없습니다.'},
+{k:'ring',t:'전화 벨',w:'열세 번째 책상의 포스트잇, 탕비실 전화 당번표',l:['숫자가 손글씨','숫자까지 인쇄'],v:['일곱 번','열두 번'],a:['일곱 번째 벨이 울린 뒤 받는다','열두 번째 벨이 울린 뒤 받는다'],n:'다음 벨까지 1초 남짓입니다. 기회는 한 판에 한 번뿐입니다.'},
+{k:'mirror',t:'먼저 웃는 거울',w:'화장실 문 안쪽 낙서, 안쪽 칸 벽',l:['뒤집힌 거울 글씨','바로 읽히는 글씨'],v:['가만히 있어','바로 뒤돌아'],a:['‘표정을 유지한다’를 꾹 누른다','‘거울에 등을 돌린다’'],n:['3초 넘게 누르고 있어야 합니다. 일찍 떼면 오염도 10%, 다시 할 수 있습니다.','틀려도 오염도 15%만 오르고 다시 할 수 있습니다.']},
+{k:'mask',t:'가면 쓴 직원',w:'회의실 CCTV, 비상계단 문 안내문',l:['파란 볼펜, 시간이 흐르는 화면','검은 볼펜, 13:13:13에 멈춘 화면'],v:['눈 감고 열셋','고개 숙여 인사'],a:['눈을 감고 열셋까지 센다','고개 숙여 인사한다'],n:['천천히 누르고, 중간에 최 요원이 눈을 뜨라고 해도 끝까지 셉니다.','눈은 감지 않습니다.']}];
+let ds=get('f13g_dec',{});
+const seg=(k,f,n,o)=>`<fieldset class="seg"><legend>${n}</legend>${o.map((x,i)=>`<button type="button" id="d-${k}-${f}-${i}" data-k="${k}" data-f="${f}" data-i="${i}" aria-pressed="${ds[k]?.[f]===i}">${x}</button>`).join('')}</fieldset>`;
+const drawD=()=>{$('#dec').innerHTML=D.map(q=>{const s=ds[q.k]||{},ok=s.l!=null&&s.v!=null,i=ok?(s.l?1-s.v:s.v):0;
+return `<div class="q"><h3>${q.t}</h3>${seg(q.k,'l','단서의 생김새',q.l)}${seg(q.k,'v','적힌 내용',q.v)}<p class="ans${ok?'':' no'}" aria-live="polite">${ok?q.a[i]+`<small>${s.l?'가짜 단서라 반대로 합니다. ':''}${Array.isArray(q.n)?q.n[i]:q.n}</small>`:'본 단서를 고르면 여기에 답이 적힌다'}</p></div>`}).join('')};
+$('#dec').onclick=e=>{const b=e.target.closest('button');if(!b)return;const {k,f,i}=b.dataset,s=ds[k]||(ds[k]={});s[f]=s[f]===+i?null:+i;put('f13g_dec',ds);drawD();document.getElementById(b.id).focus()};
+$('#decReset').onclick=()=>{ds={};put('f13g_dec',ds);drawD()};drawD();
+
+/* 동선 */
+$('#steps').innerHTML=[
+['12:13','사무실 > 열세 번째 책상','증거 1 <b class="b">업무일지</b>, 포스트잇 확인'],
+['12:15','사무실 > 전화 > 정답 횟수 뒤 받기','증거 2 <b class="b">전화</b>','놓치면 이번 판은 달력을 못 넘긴다'],
+['12:16','화장실 > 문 안쪽 낙서 > 세면대 거울','증거 3 <b class="b">사원증</b>'],
+['12:18','엘리베이터 홀 > 무전 > "뭐라고 부르셨어요?"','비상계단 문 안내문 확인'],
+['12:19','비상계단으로 내려가기 > 가면 > 정답 행동','통과해야 열쇠가 생긴다','틀리면 12층에서 다시 내려오기'],
+['12:23','1층 경비실 > 열쇠함 > 외선 전화','<b class="b">R ― 13 열쇠</b>, <b class="b">진짜 9조</b>'],
+['12:26','로비 > "됐습니다." > 엘리베이터 > 12층','','명함 받지 않기'],
+['12:28','계단으로 옥상 > 난간 너머 > 옥상 구석 > 철문','열쇠로 연다'],
+['12:31','13층 > 대답하지 않기 > 사원증 열세 장','','자리에 앉지 않기'],
+['12:36','옥상 > 12층 > 탕비실 > 이름 부르기 > 달력 넘기기','<b class="b">전원 생환</b>','사원증을 내려놓지 않기']
+].map(([t,h,p,x])=>`<li><time>${t}</time>${sp(`${ar(h)}<p>${p}${p&&x?'<br>':''}${x?`<span class="x">${x}</span>`:''}</p>`,false)}</li>`).join('');
+
+/* 장소: [종류, 글] */
+const P=[
+['12층','',[['사무실',[['증거','열세 번째 책상의 업무일지'],['증거','울리는 전화를 정답 횟수 뒤에 받기'],['숨은 수칙','복합기, 10번. 회의실 비밀번호도 여기'],['회복','수첩 첫 장에 이름 적기, 5%']]],
+['탕비실',[['단서','냉장고의 전화 당번표'],['뒷면 메모','커피믹스 상자'],['회복','커피 첫 잔, 8%']]],
+['화장실',[['단서','문 안쪽 낙서와 안쪽 칸 벽'],['증거','세면대 거울'],['뒷면 메모','세면대 아래'],['회복','거울 다음에 세수, 6%']]],
+['회의실',[['단서','화이트보드 메모'],['숨은 수칙','CCTV, 12번. 비밀번호는 복합기의 퇴근 시각 네 자리, 세 번 틀리면 잠김'],['뒷면 메모','화이트보드 지운 자국'],['단서','명함꽂이의 백일몽 명함']]],
+['엘리베이터 홀',[['단서','비상계단 문 안내문'],['뒷면 메모','소화전 함']]]]],
+['옥상','',[['옥상',[['길','난간 너머 → 구석 → 철문'],['숨은 수칙','물탱크 옆 담배 깡통에서 11번'],['회복','난간에서 바람 맞기, 6%']]]]],
+['13층','r',[['불 꺼진 사무실',[['사원증','책상마다 한 장씩, 모두 열세 장'],['숨은 수칙','열세 번째 책상에서 13번'],['주의','처음 들어갈 때 오염도 +10%']]]]],
+['7층','',[['문서고와 열람실',[['단서','개정판 상자'],['뒷면 메모','문서고 선반 뒤 상자 사이']]]]],
+['4층','',[['의무실과 수면실',[['회복','의무실 침대, 10%'],['회복','수면실 커튼, 4%. 오염도 50% 이상이면 +15%']]]]],
+['1층','',[['경비실',[['열쇠','열쇠함의 R ― 13. 가면을 통과한 뒤에'],['길','외선 전화로 진짜 9조 듣기'],['뒷면 메모','근무일지 마지막 장'],['단서','출입 기록부']]],
+['로비',[['뒷면 메모','방명록 사이'],['주의','소파의 남자가 주는 명함은 받지 않기']]]]]];
+let done=get('f13g_pl',{});
+$('#floors').innerHTML=P.map(([f,c,rs],a)=>`<div class="fl ${c}"><div class="no">${f}</div><div>${rs.map(([n,it],b)=>`<div class="rm"><h3>${n}</h3>${sp(`<ul>${it.map(([g,t],i)=>{const id=`p-${a}-${b}-${i}`;return `<li><label for="${id}"><input type="checkbox" id="${id}" data-g="${g}"${done[id]?' checked':''}><span><span class="tag${g==='주의'?' d':''}">${g}</span>${t}</span></label></li>`}).join('')}</ul>`,false)}</div>`).join('')}</div></div>`).join('');
+const prog=()=>{const c=g=>{const a=[...document.querySelectorAll(`#floors [data-g="${g}"]`)];return `${g} ${a.filter(x=>x.checked).length}/${a.length}`};$('#prog').textContent=['증거','숨은 수칙','뒷면 메모'].map(c).join(',  ')};
+$('#floors').onchange=e=>{done[e.target.id]=e.target.checked;put('f13g_pl',done);prog()};
+$('#plReset').onclick=()=>{done={};put('f13g_pl',done);document.querySelectorAll('#floors input').forEach(x=>x.checked=false);prog()};prog();
+
+/* 호칭 */
+const who=$('#who');who.value=get('f13g_nm','홍길동')||'홍길동';
+const call=()=>{const n=who.value.trim()||'이름',k=n.replace(/\s/g,''),is=(...a)=>a.includes(k);put('f13g_nm',who.value.trim());
+const r=is('청동','류재관','청동요원','류재관요원')?['청동아',['청동 요원','청동이']]:is('포도','포도요원','김솔음','솔음','김솔음요원')?['포도야, 우리 포도',['포도 씨','우리 포도 요원']]:is('비료')?['시민님',[n+' 씨',n+' 시민님']]:[n+' 신입님',[n+' 신입',n+'신입님']];
+$('#call').innerHTML=`<dt>진짜</dt><dd class="t">${esc(r[0])}</dd><dt>가짜, 처음</dt><dd class="f">${esc(r[1][0])}</dd><dt>가짜, 호칭을 확인한 뒤로는</dt><dd class="f">${esc(r[1][1])}</dd>`};
+who.oninput=call;call();
+
+/* 오염도 */
+$('#heal').innerHTML=[['의무실 침대에 눕기',10],['탕비실 커피 첫 잔',8],['거울을 넘긴 뒤 세수',6],['옥상에서 바람 맞기',6],['경비실 외선 전화 첫 통화',6],['수첩에 이름 적기',5],['숨 고르기, 10분마다 다시',4],['숨은 수칙 찾기, 처음 두 번',3],['진짜 무전에 대답하기, 처음 두 번',3]].map(([t,n])=>`<li><div class="h"><span>${t}</span><b>${n}%</b></div><i style="width:${n*10}%"></i></li>`).join('');
+$('#th').innerHTML=[['15%','손목시계가 틀리고 가짜 사무실이 나온다 → 문을 닫았다 다시 연다'],['25%','사무실 TV에 브라운 → 채널을 돌린다'],['30%','3조가 "금요일"로 보인다 → 무시'],['35%','엉뚱한 선택지가 끼어든다 → 누르지 않기'],['40%','엘리베이터가 13층에 멈춘다 → 닫힘 버튼 5초 안에 열세 번'],['45%','수첩 메모 한 줄이 반대로 보인다'],['50%','시간이 더 들고, 6조가 13시 31분으로 보인다 → 무시'],['70%','1조가 "누르십시오"로 보인다 → 무시'],['100%','‘열네 번째’ 결말']].map(([a,b])=>`<li><b>${a}</b><span>${b}</span></li>`).join('');
+
+/* 돌발 */
+$('#ev').innerHTML=[
+['형광등이 한꺼번에 꺼지고 의자 바퀴 소리가 난다','그 자리에서 가만히 기다린다'],
+['불이 꺼지고 누르는 곳만 비춰 볼 수 있다','벽을 따라 문을 찾는다','15초 안에. 서 있는 사람은 비추지 않기'],
+['등 뒤에서 최 요원 목소리가 부른다','못 들은 척 계속 걷는다'],
+['퇴근이 13시 31분으로 미뤄졌다는 방송','어느 쪽이든 안전',''],
+['벽의 내선 전화가 울린다','울리게 둔다'],
+['복도 끝에서 가면이 걸어온다','수칙 5조의 정답대로',''],
+['처음 보는 직원이 같이 내려가자고 한다','"먼저 가세요."'],
+['물방울이 수칙 한 줄을 지운다','종이를 털어 낸다',''],
+['발소리가 하나 더 들린다','그대로 걷는다'],
+['엘리베이터가 저절로 열린다','닫힘 버튼을 누르러 다가간다'],
+['복합기가 멈추지 않고 종이를 뱉는다','등을 돌린다'],
+['포트가 끓고 종이컵이 늘어서 있다','포트 전원을 끈다'],
+['무전기가 켜지고 숫자를 센다','음량을 줄인다'],
+['안쪽에서 문을 두드린다','대답하지 않는다'],
+['빗방울이 위로 올라간다','눈을 돌린다',''],
+['사내 메신저가 내 이름을 저절로 쓴다','입력창을 지운다','지우기 열두 번'],
+['키보드 소리에 맞춰 선택지가 고쳐 쓰인다','아직 바뀌지 않은 선택지를 바로 고른다'],
+['화면이 거울처럼 뒤집힌다','‘눈을 감았다 뜬다’','혼자 똑바로 읽히는 글씨'],
+['발끝에 엎어진 사원증이 걸린다','그대로 두고 지나간다'],
+['사무실에 열두 명이 앉아 있다','문을 닫았다가 다시 연다','']
+].map(([s,a,n])=>`<li><span class="s">${s}</span>${sp(`<span class="a">→ ${a}</span>${n?`<small>${n}</small>`:''}`,false)}</li>`).join('');
+
+/* 결말 */
+const E={
+1:['E-01','금요일의 끝','괴담 종료','토요일의 증거 셋을 모아, 탕비실 달력 앞에 서 보자.',"증거 셋 모으기 > 탕비실 > 달력 넘기기",["사원증 이름은 부르지 않은 채로"]],
+2:['E-02','명단 제출','생존 귀환','사람을 데려갈 수 없다면, 이름이라도 품에 넣고 게이트로.',"13층 > 사원증 열세 장 > 1층 게이트",[]],
+3:['E-03','정시 퇴근','생존 귀환','아무것도 못 했어도 괜찮다. 시간 안에 게이트만 찍으면.',"사원증 없이 > 1층 게이트",["13:13 전에"]],
+4:['E-04','교대 근무','자진 잔류','수칙은 아홉 줄이 끝이 아니다. 13층에 자리가 하나 비어 있다.',"옥상 철문 > 13층 > 빈 책상(숨은 수칙 13번) > 열세 번째 자리에 앉기",["R ― 13 열쇠 필요"]],
+5:['E-05','이름','실종','13층에서 누군가 이름을 묻는다면.',"옥상 철문 > 13층 > 이름 말하기",["처음 들어갔을 때만"]],
+6:['E-06','열셋까지','실종','가면 앞에서, 수칙과 다르게 굴어 본다면.',"비상계단 > 가면 > 눈 감고 세기 > 여섯 뒤 ‘눈을 뜬다’",["5조 정답이 ‘눈 감고 열셋’인 판에서만"]],
+7:['E-07','거울 근무','실종','거울 속 내가 먼저 웃을 때, 따라 웃는다면.',"화장실 > 세면대 > 따라 웃기",[]],
+8:['E-08','이직','소속 변경','로비 소파의 남자가 내미는 명함을 받는다면.',"로비 > 경비실 > 다시 로비 > 명함 받기",[]],
+9:['E-09','무전 너머','실종','요원님 목소리가 엘리베이터를 타라고 할 때, 그 말을 믿는다면.',"철수 요청 > 엘리베이터를 탄다",["또는 엘리베이터로 오라는 가짜 무전에 대답 → 12층에서 7층 이하로"]],
+10:['E-10','야근 연장','실종','13시 13분이 지나도록 건물 안에 남는다면.',"건물 안 > 13:13 넘기기",["신뢰가 높으면 한 번 2분을 벌어 준다 → 계속 버티기"]],
+11:['E-11','방송 종료','강제 종료','사무실 화면에 누가 나와서 제안을 한다. 받아들인다면.',"오염도 25% 이상 > 12층 사무실 > \"쇼를 끝내 줘.\" > 방송 종료",["브라운은 한 판에 한 번"]],
+12:['E-12','조퇴','근무 이탈','도저히 못 하겠으면, 무전으로 철수를 요청할 수도 있다.',"철수 요청 > 계단으로 내려간다 > 카드 찍기",[]],
+13:['E-13','13층','실종','엘리베이터 버튼이 하나 늘었다. 눌러 본다면.',"엘리베이터 > 13 버튼",["버튼은 타고 잠시 뒤에 나타난다"]],
+14:['E-00','토요일','전원 생환','증거 셋만으로는 한 명이 모자란다. 이름까지 품에 넣고 달력을 넘겨 보자.',"증거 셋 > 경비실 외선 전화 > 13층 사원증 > 탕비실 > 이름 부르기 > 달력 넘기기",["증거 셋: 업무일지, 전화, 거울"]],
+99:['E-99','열네 번째','오염 100%','오염도를 끝까지 내버려 둔다면.',"오염도 100%",["가장 빠른 길: 탕비실 → 증거 없이 달력 넘기기 반복"]]};
+let got=get('f13g_end',[]),sel=14;
+const drawM=()=>{let h=['일','월','화','수','목','금','토'].map((w,i)=>`<div class="wd ${i?i===6?'sa':'':'sun'}">${w}</div>`).join('');
+for(let d=1;d<=35;d++){const n=d===32?99:d,e=E[n],w=(d-1)%7;h+=e?`<button type="button" id="e-${n}" data-n="${n}" aria-pressed="${sel===n}" class="${got.includes(n)?'got':''}" aria-label="${e[0]} ${e[1]}${got.includes(n)?', 본 결말':''}"><b class="${n===99||n===13||!w?'x':w===6?'sa':''}">${n}</b><span class="t">${e[1]}</span></button>`:`<div class="o"><b>${d<32?d:''}</b></div>`}
+$('#mon').innerHTML=h;$('#cnt').textContent=`본 결말 ${got.length} / 15`};
+const drawE=()=>{const e=E[sel],g=got.includes(sel);$('#det').innerHTML=`<h3>${e[1]}</h3><p class="g">${e[0]}, ${e[2]}</p>${sp(`<p class="hn">${e[3]}</p>`,false)}<div class="c">${sp(ar(e[4])+(e[5].length?`<ul>${e[5].map(x=>`<li>${x}</li>`).join('')}</ul>`:''),false)}</div><div class="row"><button type="button" class="btn" id="eGot" aria-pressed="${g}">${g?'본 결말 표시 지우기':'본 결말로 표시'}</button></div>`;
+$('#eGot').onclick=()=>{got=g?got.filter(x=>x!==sel):[...got,sel];put('f13g_end',got);drawM();const o=[...document.querySelectorAll('#det .sp')].map(q=>q.classList.contains('on'));drawE();document.querySelectorAll('#det .sp').forEach((q,i)=>o[i]&&spT(q));$('#eGot').focus()}};
+$('#mon').onclick=e=>{const b=e.target.closest('button');if(!b)return;sel=+b.dataset.n;drawM();drawE();$('#e-'+sel).focus({preventScroll:true});const r=$('#det').getBoundingClientRect();if(r.top>innerHeight-160)$('#det').scrollIntoView({block:'nearest'})};
+drawM();drawE();
+
+/* 표식 */
+$('#mk').innerHTML=[
+['맨정신','탕비실의 쓴 커피, 꼭 마셔야 할까.','커피 마시지 않기 → 생존'],
+['같은 얼굴','거울 속 얼굴, 한 번에 알아맞혀 보자.','거울 → 한 번에 정답'],
+['누르지 않았다','엘리베이터 버튼이 하나 늘어도 모른 척 내려 보자.','엘리베이터 → 13 버튼 확인 → 누르지 않고 내리기'],
+['열세 명','실종자는 열세 명. 사람이 안 되면 이름이라도 데려가자.','사원증 열세 장 → 생존'],
+['호칭을 들었다','진짜 요원님이 나를 뭐라고 부르는지 기억해 두자.','무전 모두 받기 → 가짜 두 번 이상 가려내기 → 생존. 가짜에 대답하거나 진짜를 끄면 실패'],
+['파란 볼펜','같은 단서라도 파란 볼펜과 검은 볼펜은 다르다. 둘 다 찾아보자.','3·4·5·7조 힌트 두 곳씩 모두 보기 → 생존. 화장실 칸 벽은 거울보다 먼저'],
+['끝까지 셌다','가면 앞에서 눈을 감아야 하는 날이라면, 끝까지.','비상계단 가면 → 눈 감고 열셋까지. 정답이 ‘인사’인 판이면 오염도 +25%'],
+['13:12','13시 13분 바로 직전까지 버텨 보자.','13:12까지 버티기 → 게이트 또는 달력. 1층 전광판으로 확인'],
+['한 번 본 것','건물을 오래 돌아다닐수록 별일이 다 생긴다.','돌발 이벤트 19종 모두 겪기. 여러 판에 걸쳐 쌓임'],
+['열네 번째','오염도를 끝까지 내버려 두면.','오염도 100%'],
+['봐줬다','처분이 내려진 뒤에도, 걸어 볼 번호가 하나 있다.','‘최요원’으로 세 번 서명 → 차단 → 화면 빠르게 세 번 두드리기 → 1717-8282-42. 이어하기 저장은 지워짐']
+].map(([n,h,c],i)=>`<div class="mi"><h3>${n}</h3>${sp(`<p>${h}</p>`,false)}${sp(c,false)}</div>`).join('');
+}
+</script>
+</body>
+</html>
